@@ -7,10 +7,15 @@ JUMP is a free, local document editor and PDF reader for Apple Silicon Macs and 
 
 ## Current Public Beta / 当前公开测试版
 
-- **macOS · Apple Silicon · 1.0.0-beta.3** · [Download](https://github.com/Jump-shit/JUMP-releases/releases/download/v1.0.0-beta.3/JUMP-1.0.0-beta.3-macos-arm64.dmg) · [Release Notes](https://github.com/Jump-shit/JUMP-releases/releases/tag/v1.0.0-beta.3) · [SHA-256](https://github.com/Jump-shit/JUMP-releases/releases/download/v1.0.0-beta.3/JUMP-1.0.0-beta.3-macos-arm64.dmg.sha256). Ad hoc signed. No Apple Developer ID signature or Apple notarization.
-  10,521,775 bytes · SHA-256 `32d065535d1ef541c5a7876683af0ad9baf3182eeb1c036bc6617d66ab6ac18e`.
-- **Windows 11 · x64 · 1.0.0-beta.3** · [Download](https://github.com/Jump-shit/JUMP-releases/releases/download/v1.0.0-beta.3/JUMP-1.0.0-beta.3-windows-x64-setup.exe) · [Release Notes](https://github.com/Jump-shit/JUMP-releases/releases/tag/v1.0.0-beta.3) · [SHA-256](https://github.com/Jump-shit/JUMP-releases/releases/download/v1.0.0-beta.3/JUMP-1.0.0-beta.3-windows-x64-setup.exe.sha256). Unsigned NSIS installer. Requires Microsoft Edge WebView2 Runtime. SmartScreen may prompt.
-  9,111,150 bytes · SHA-256 `a4541a39e602dc47878f3445433ba81be68478ed71706a90bbcd6d1ea94aed7a`.
+Eight notebook bindings, eight folder styles, shared charms and JUMP Studio customization.
+八种笔记本装订、八种文件夹款式，共享挂饰和 JUMP Studio 个性化。
+
+- **macOS · Apple Silicon · 1.0.0-beta.4** · [Download](https://github.com/Jump-shit/JUMP-releases/releases/download/v1.0.0-beta.4/JUMP-1.0.0-beta.4-macos-arm64.dmg) · [Release Notes](https://github.com/Jump-shit/JUMP-releases/releases/tag/v1.0.0-beta.4) · [SHA-256](https://github.com/Jump-shit/JUMP-releases/releases/download/v1.0.0-beta.4/JUMP-1.0.0-beta.4-macos-arm64.dmg.sha256). Ad hoc signed, not notarized.
+  10,531,275 bytes · SHA-256 `f81711502a1c0a879a8e4fdaafa5362bbc40a64c57ae17796133107a41c3395c`.
+- **Windows 11 · x64 · 1.0.0-beta.4** · [Download](https://github.com/Jump-shit/JUMP-releases/releases/download/v1.0.0-beta.4/JUMP-1.0.0-beta.4-windows-x64-setup.exe) · [Release Notes](https://github.com/Jump-shit/JUMP-releases/releases/tag/v1.0.0-beta.4) · [SHA-256](https://github.com/Jump-shit/JUMP-releases/releases/download/v1.0.0-beta.4/JUMP-1.0.0-beta.4-windows-x64-setup.exe.sha256). Unsigned NSIS installer. WebView2 required.
+  9,126,855 bytes · SHA-256 `bfb478640b663e811bb42cfdcc4bbfe1746e8721921586c666b45d8fa5df3c2a`.
+
+[Previous Mac and Windows Beta.3 downloads](https://github.com/Jump-shit/JUMP-releases/releases/tag/v1.0.0-beta.3)
 
 ## Previous macOS betas / 以往 Mac 测试版
 
