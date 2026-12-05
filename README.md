@@ -7,13 +7,15 @@ JUMP is a free, local document editor and PDF reader for Apple Silicon Macs and 
 
 ## Current Public Beta / 当前公开测试版
 
-Eight notebook bindings, eight folder styles, shared charms and JUMP Studio customization.
-八种笔记本装订、八种文件夹款式，共享挂饰和 JUMP Studio 个性化。
+Beta.9 updates version display, Word import, PDF filing, and JUMP Studio.
+Beta.9 修复版本号显示，改善 Word 导入、PDF 归档和 JUMP Studio。
 
-- **macOS · Apple Silicon · 1.0.0-beta.4** · [Download](https://github.com/Jump-shit/JUMP-releases/releases/download/v1.0.0-beta.4/JUMP-1.0.0-beta.4-macos-arm64.dmg) · [Release Notes](https://github.com/Jump-shit/JUMP-releases/releases/tag/v1.0.0-beta.4) · [SHA-256](https://github.com/Jump-shit/JUMP-releases/releases/download/v1.0.0-beta.4/JUMP-1.0.0-beta.4-macos-arm64.dmg.sha256). Ad hoc signed, not notarized.
-  10,531,275 bytes · SHA-256 `f81711502a1c0a879a8e4fdaafa5362bbc40a64c57ae17796133107a41c3395c`.
-- **Windows 11 · x64 · 1.0.0-beta.4** · [Download](https://github.com/Jump-shit/JUMP-releases/releases/download/v1.0.0-beta.4/JUMP-1.0.0-beta.4-windows-x64-setup.exe) · [Release Notes](https://github.com/Jump-shit/JUMP-releases/releases/tag/v1.0.0-beta.4) · [SHA-256](https://github.com/Jump-shit/JUMP-releases/releases/download/v1.0.0-beta.4/JUMP-1.0.0-beta.4-windows-x64-setup.exe.sha256). Unsigned NSIS installer. WebView2 required.
-  9,126,855 bytes · SHA-256 `bfb478640b663e811bb42cfdcc4bbfe1746e8721921586c666b45d8fa5df3c2a`.
+- **macOS · Apple Silicon · 1.0.0-beta.9** · [Download](https://github.com/Jump-shit/JUMP-releases/releases/download/v1.0.0-beta.9/JUMP-1.0.0-beta.9-macos-arm64.dmg) · [Release Notes](https://github.com/Jump-shit/JUMP-releases/releases/tag/v1.0.0-beta.9) · [SHA-256](https://github.com/Jump-shit/JUMP-releases/releases/download/v1.0.0-beta.9/JUMP-1.0.0-beta.9-macos-arm64.dmg.sha256). Ad hoc signed, not notarized.
+  10,543,694 bytes · SHA-256 `2070682b590fd4d4f29299020964cb682c408cf92f92bb544bebb84468ae5a80`.
+- **Windows 11 · x64 · 1.0.0-beta.9** · [Download](https://github.com/Jump-shit/JUMP-releases/releases/download/v1.0.0-beta.9/JUMP-1.0.0-beta.9-windows-x64-setup.exe) · [Release Notes](https://github.com/Jump-shit/JUMP-releases/releases/tag/v1.0.0-beta.9) · [SHA-256](https://github.com/Jump-shit/JUMP-releases/releases/download/v1.0.0-beta.9/JUMP-1.0.0-beta.9-windows-x64-setup.exe.sha256). Unsigned NSIS installer. WebView2 required.
+  9,134,017 bytes · SHA-256 `58a84a0dc904a8cc33a207c3eb0e2bd436372a37934b3b0d4ab2a46ba1e7d9df`.
+
+[Previous Mac and Windows Beta.4 downloads](https://github.com/Jump-shit/JUMP-releases/releases/tag/v1.0.0-beta.4)
 
 [Previous Mac and Windows Beta.3 downloads](https://github.com/Jump-shit/JUMP-releases/releases/tag/v1.0.0-beta.3)
 
